@@ -1,2 +1,3 @@
-# Stocky-AI-frontend
-Stocky.AI – A luxurious and minimalist PWA stock assistant for retail investors. AI-driven predictions, portfolio tracking, and voice-powered interactions.
+# StockyAI Frontend
+
+This is the React-based frontend for StockyAI, including logo, favicon, and core setup.
